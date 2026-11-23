@@ -43,19 +43,20 @@ def txid_mode_intro():
     col1, col2 = st.columns([4, 2])
     with col1:
         st.markdown("Welcome to the Transcript ID Analysis page.")
-        st.markdown("""1) By clicking on "Load Transcript", you will be shown a plot with the aggregate inferred A-sites of 
-        the Ribosome-Protected Footprints (RPFs), across the available studies. You are also allowed to download the data as a .csv, if you wish so.
+        st.markdown("""1) By clicking on "Load Transcript", RiboMARTA will extract the coverage data for your selected transcript.
+        It will be shown as plot, where on the x-axis you have the sequence position, while on the y-axis are the aggregated
+        counts (5' end of the inferred A/P-sites of each footprint) across all the selected datasets.
+        You are also allowed to download the data as a .csv, if you wish so.
         
-        **BEWARE** The positions on the transcript plots are shown as 0-indexed (the first nt positon is numbered 0, 
-        instead of 1) for internal consistency. 
+        **BEWARE** The positions on the transcript plots are shown as 0-indexed 
+        (the first nt positon is numbered 0, instead of 1) for internal consistency. 
         
         """)
         st.markdown(
             """2) Once the plots are visualised, you can click on 'Select Ranges' to specify the areas of the transcript
-             you want to compare in the analysis. You will be asked to select a baseline, a target, and a noise region.""")
+             you want to compare in the analysis. You will be asked to select a *baseline*, a *target*, and a *noise control* region.""")
         st.markdown(
-            """3) Finally, you can decide whether you want to take into consideration the regions' mappability track (the dotted line
-             above the plots) through the use of a Smoothing Option.""")
+            """3) Finally, you can decide whether you want to aggregate or smooth your data, using the available options.""")
     with col2:
         st.markdown("<br><br>", unsafe_allow_html=True)
         st.image(st.session_state["marta_images"]["explaining"], width=180)

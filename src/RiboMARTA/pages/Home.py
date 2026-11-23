@@ -20,20 +20,26 @@ with col2:
     st.markdown("""Welcome to RiboMARTA. My name is Marta, and I am here to guide you
 through the app and the analysis steps. You are currently in the starting page of the analysis workflow.
     
-First thing first, you need to decide which organism to use among the ones currently available 
+First thing first, you need to decide which organism to use among the ones currently available. 
 
 You can then proceed to compare the Relative Translational Activity (RTA) across:
 
-- Regions of a transcript (Ensembl Transcript ID mode)
-- Genomic coordinates (Genomic Coordinates mode, currently in beta)
+- Regions of a transcript (*Ensembl Transcript ID mode*)
+- Genomic coordinates (*Genomic Coordinates* mode)
 
 The first mode is easier for inexperienced users, while the latter allows for more fine control over the areas tested.
 
-- You can also upload raw data previously retrieved by RiboMARTA (File Upload mode).
+- You can also upload raw data previously retrieved by RiboMARTA (*File Upload* mode).
 
 Once you are settled, press 'Next' to proceed to the dataset filtering page.
 """ )
 
+with st.expander(" Help - Setting up your own organism", icon = "⚙️"):
+    st.markdown("""The current page showcases the available options with the default .yaml settings file. If you want to
+     use RiboMARTA locally, you need to follow the repo instructions to compile the .yaml file with the paths to your 
+     own input files and references. Once you do so, if you reload the app, you should be able to select your own
+      references and data!
+    """)
 
 ##### Organism Loader #####
 st.write("###  Select Organism 🦠")
