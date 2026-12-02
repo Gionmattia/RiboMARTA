@@ -72,3 +72,9 @@ elif option ==  "File Upload":
 
 elif option ==  "None Selected":
     st.write("To move forward, please select the analysis mode you desire.")
+
+st.markdown("""
+### Cite Us:
+
+If you use RiboMARTA, please reference the following DOI: https://doi.org/10.5281/zenodo.23477139
+""")
